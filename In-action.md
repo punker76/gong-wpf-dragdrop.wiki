@@ -1,9 +1,9 @@
-![screenshot01](./screenshots/2016-09-03_00h51_35.png)
+![screenshot01](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/screenshots/2016-09-03_00h51_35.png)
 
-![screenshot02](./screenshots/2016-09-03_00h52_20.png)
+![screenshot02](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/screenshots/2016-09-03_00h52_20.png)
 
-![screenshot03](./screenshots/2016-09-03_00h53_03.png)
+![screenshot03](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/screenshots/2016-09-03_00h53_03.png)
 
-![screenshot04](./screenshots/2016-09-03_00h53_21.png)
+![screenshot04](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/screenshots/2016-09-03_00h53_21.png)
 
-![gif01](./screenshots/DragDropSample01.gif)
+![gif01](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/screenshots/DragDropSample01.gif)
