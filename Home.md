@@ -1,4 +1,4 @@
-![logo](GongSolutions.Wpf.DragDrop.Full.png)
+![logo](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/GongSolutions.Wpf.DragDrop.Full.png)
 
 ## Introduction
 
@@ -14,29 +14,22 @@ The **GongSolutions.WPF.DragDrop** library is an easy to use drag'n'drop framewo
 + Can display Adorners to give the user visual feedback of the operation in progress.
 + Has sensible defaults so that you have to write less code for common operations.
 
+## How to Use
+
+#### + [[Installation|Installation]]
+#### + [[Usage|Usage]]
+#### + [[In action|In action]]
+
 ## Want to say thanks?
 
 + This framework is free, can be used in commercial applications too, so please hit the :star: Star :star: button, cause this is the only payment (Cash donations are also being accepted ;-P ).
 
-## Installation
-
-You can download or fork the source code and compile it. You need at least VS Community 2015 or higher.  
-Or: You take the latest version from NuGet: [https://www.nuget.org/packages/gong-wpf-dragdrop](https://www.nuget.org/packages/gong-wpf-dragdrop/)
 
 ## Strong naming
 
 I will not do this anymore for this packages (started with v1.0). If you need this then you should use the [Strong Namer](https://github.com/dsplaisted/strongnamer) from @dsplaisted, it's an easy to add NuGet package which will help you.
 
-## Namespace
+## Want to see more ?
 
-To use `GongSolutions.WPF.DragDrop` in your application you need to add the namespace to your Xaml files.
-
-```xaml
-xmlns:dd="urn:gong-wpf-dragdrop"
-```
-
-or
-
-```xaml
-xmlns:dd="clr-namespace:GongSolutions.Wpf.DragDrop;assembly=GongSolutions.Wpf.DragDrop"
-```
+#### + [[Release History|Release History]]
+#### + [[License|License]]
