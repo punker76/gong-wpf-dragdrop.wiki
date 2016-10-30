@@ -1,4 +1,3 @@
-## Release History
 
 + **1.0.0** (tba 2016)
 	- [#107](https://github.com/punker76/gong-wpf-dragdrop/pull/107), [#108](https://github.com/punker76/gong-wpf-dragdrop/pull/108): Fixed Group insertion adorner
