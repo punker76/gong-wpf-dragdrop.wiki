@@ -42,4 +42,4 @@ More informations about the reason of this decision can be found here:
 ## Want to see more ?
 
 #### + [[Release History|Release History]]
-#### + [[License|License]]
+#### + [License](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/LICENSE)
