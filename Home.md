@@ -22,24 +22,8 @@ The **GongSolutions.WPF.DragDrop** library is an easy to use drag'n'drop framewo
 
 ## Want to say thanks?
 
-+ This framework is free, can be used in commercial applications too, so please hit the :star: Star :star: button, cause this is the only payment (Cash donations are also being accepted ;-P ).
+This framework is free and can be used for free, open source and commercial applications. It's tested and contributed by many people... So mainly hit the :star: button, that's all... thx :squirrel: (:dollar:, :euro:, :beer: or some other gifts are also being accepted...).
 
-
-## Strong naming
-
-I will not do this anymore for this packages (beginning with v1.0).
-
-Why?
-
-Strong-named assemblies are only useful in some rare scenarios. If you need strong-named assembly then you can compile the source by yourself ore use the [Strong Namer](https://github.com/dsplaisted/strongnamer) from Daniel Plaisted @dsplaisted or [Strong-Name Signer](https://github.com/brutaldev/StrongNameSigner) from Werner van Deventer @brutaldev.
-
-More informations about the reason of this decision can be found here:
-
-- [Still Strong-Naming your Assemblies? You do know it’s 2016, right?](https://www.pedrolamas.com/2016/03/01/still-strong-naming-your-assemblies-you-do-know-its-2016-right/)
-- [XAML Behaviors UWP Managed 1.1.0](https://www.pedrolamas.com/2016/02/23/xaml-behaviors-uwp-managed-1-1-0/)
-- [Strong-Named Assemblies](https://docs.microsoft.com/en-us/dotnet/framework/app-domains/strong-named-assemblies)
-
-## Want to see more ?
-
+#### + [[Strong naming|Strong-naming]]
 #### + [[Release History|Release History]]
 #### + [License](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/LICENSE)
