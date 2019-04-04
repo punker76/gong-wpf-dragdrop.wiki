@@ -16,7 +16,7 @@ The **GongSolutions.WPF.DragDrop** library is an easy to use drag'n'drop framewo
 
 ## How to Use
 
-#### + [[Installation|Installation]]
+#### + [[Building|Building]] the `gong-wpf-dragdrop` solution
 #### + [[Usage|Usage]]
 #### + [[In action|In action]]
 
@@ -26,4 +26,3 @@ This framework is free and can be used for free, open source and commercial appl
 
 #### + [[Strong naming|Strong-naming]]
 #### + [[Release History|Release History]]
-#### + [License](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/LICENSE)
