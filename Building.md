@@ -1,6 +1,6 @@
 Quick started for developers
 ----------------------------
-* Download the `.NET Core 3.0.0 Preview 3` SDK from [here](https://github.com/dotnet/core/blob/master/release-notes/3.0/preview/3.0.0-preview3.md)
+* Download the `.NET Core 3.0.0 Preview 6` SDK from [here](https://github.com/dotnet/core/blob/master/release-notes/3.0/preview/3.0.0-preview6.md)
   * Make sure you only have this dotnet core 3.0 installed!
 * Make sure you have [Visual Studio 2019 (Community Edition)](https://visualstudio.microsoft.com)
 * Clone the [repository](https://github.com/punker76/gong-wpf-dragdrop)
@@ -9,7 +9,7 @@ Quick started for developers
 
 What's in the box
 -----------------
-* `.NET Core 3.0.0 Preview 3` support (why, read [here](https://blogs.msdn.microsoft.com/dotnet/2018/10/04/update-on-net-core-3-0-and-net-framework-4-8/) )
+* `.NET Core 3.0.0 Preview 6` support (why, read [here](https://blogs.msdn.microsoft.com/dotnet/2018/10/04/update-on-net-core-3-0-and-net-framework-4-8/) )
 * Also targeting .Net 4.5, 4.6 and 4.7
 
 NuGet
