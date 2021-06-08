@@ -1,4 +1,4 @@
-![logo](https://github.com/punker76/gong-wpf-dragdrop/blob/dev/GongSolutions.Wpf.DragDrop.Full.png)
+![logo](https://github.com/punker76/gong-wpf-dragdrop/blob/develop/GongSolutions.Wpf.DragDrop.Full.png)
 
 ## Introduction
 
