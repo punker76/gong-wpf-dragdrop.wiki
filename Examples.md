@@ -1,16 +1,14 @@
 ## Drop Handler Example
-A drop handler allows you to specify logic to control a drop. This responsibility will usually be delegated to your ViewModel by setting the `DropHandler` attached property:
+A drop handler allows you to specify logic to control a drop. This responsibility will usually be delegated to your `ViewModel` by setting the `DropHandler` attached property:
 
 ```xaml
-<ListBox Grid.Column="1"
-         Grid.Row="1"
-         ItemsSource="{Binding Schools}"
+<ListBox ItemsSource="{Binding Schools}"
          dd:DragDrop.IsDragSource="True"
          dd:DragDrop.IsDropTarget="True"
          dd:DragDrop.DropHandler="{Binding}" />
 ```
 
-Here we're binding the drop handler to the current DataContext, which will usually be your ViewModel.
+Here we're binding the drop handler to the current `DataContext`, which will usually be your `ViewModel`.
 
 You handle the drop in your ViewModel by implementing the `IDropTarget` interface:
 
@@ -62,7 +60,7 @@ Both of these methods accept a single `IDropInfo` parameter which contains infor
 Let's take a look at those two methods in detail. First, `DragOver`:
 
 ```csharp
-void IDropTarget.DragOver(DropInfo dropInfo)
+void IDropTarget.DragOver(IDropInfo dropInfo)
 {
     PupilViewModel sourceItem = dropInfo.Data as PupilViewModel;
     SchoolViewModel targetItem = dropInfo.TargetItem as SchoolViewModel;
@@ -93,7 +91,7 @@ If we don't set this property, the default value of `DragDropEffects.None` is us
 
 ### Drop
 ```csharp
-void IDropTarget.Drop(DropInfo dropInfo)
+void IDropTarget.Drop(IDropInfo dropInfo)
 {
     PupilViewModel sourceItem = (PupilViewModel)dropInfo.Data;
     SchoolViewModel targetItem = (SchoolViewModel)dropInfo.TargetItem;
